@@ -12,3 +12,13 @@ idea.docx
 __pycache__/
 .ipynb_checkpoints/
 *.zip
+
+# Tài liệu nội bộ của bản camera-ready (email, ghi chú, phiếu chấm có tên chuyên gia, bản PDF)
+expert/feedback/
+*.pdf
+!results/**/*.pdf
+!paper_crc/*.pdf
+Paper37_*.txt
+email_*.txt
+paper_crc/
+analysis_crc/
