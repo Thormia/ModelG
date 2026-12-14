@@ -1,0 +1,113 @@
+[{"stream_name":"stderr","time":20.36542055,"data":"[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.\n"}
+,{"stream_name":"stdout","time":34.0321211,"data":"Found existing installation: transformers 5.12.1\r\n"}
+,{"stream_name":"stdout","time":34.283786309999996,"data":"Uninstalling transformers-5.12.1:\r\n"}
+,{"stream_name":"stdout","time":46.897002277,"data":"  Successfully uninstalled transformers-5.12.1\r\n"}
+,{"stream_name":"stdout","time":47.047874331,"data":"Found existing installation: huggingface_hub 1.33.0\r\n"}
+,{"stream_name":"stdout","time":47.098423655,"data":"Uninstalling huggingface_hub-1.33.0:\r\n"}
+,{"stream_name":"stdout","time":48.007723958,"data":"  Successfully uninstalled huggingface_hub-1.33.0\r\n"}
+,{"stream_name":"stdout","time":48.058181192,"data":"Found existing installation: tokenizers 0.23.0rc0\r\n"}
+,{"stream_name":"stdout","time":48.058214152,"data":"Uninstalling tokenizers-0.23.0rc0:\r\n"}
+,{"stream_name":"stdout","time":48.25821892,"data":"  Successfully uninstalled tokenizers-0.23.0rc0\r\n"}
+,{"stream_name":"stdout","time":48.25824738,"data":"\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":66.538937537,"data":"\u001b[0m\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":66.538981867,"data":"diffusers 0.37.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.2.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":66.538986907,"data":"google-tunix 0.1.8 requires safetensors\u003c0.8, but you have safetensors 0.8.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":66.538992047,"data":"\u001b[0m\u001b[33mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":66.68878458,"data":"\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":66.68883188,"data":"\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m A new release of pip is available: \u001b[0m\u001b[31;49m25.0.1\u001b[0m\u001b[39;49m -\u003e \u001b[0m\u001b[32;49m26.2.1\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":66.688840211,"data":"\u001b[1m[\u001b[0m\u001b[34;49mnotice\u001b[0m\u001b[1;39;49m]\u001b[0m\u001b[39;49m To update, run: \u001b[0m\u001b[32;49mpip install --upgrade pip\u001b[0m\r\n"}
+,{"stream_name":"stderr","time":97.324944267,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":97.324982817,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":97.324989407,"data":"\n"}
+,{"stream_name":"stderr","time":97.324994127,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/experimental/gru.py:113: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":97.325018197,"data":"  * **h_n**: tensor of shape :math:`(D * \\text{num\\_layers}, H_{out})` or\n"}
+,{"stream_name":"stderr","time":105.086486129,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":105.086526869,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":105.086532739,"data":"\n"}
+,{"stream_name":"stderr","time":105.086537589,"data":"/usr/local/lib/python3.12/site-packages/torch_xla/__init__.py:258: UserWarning: `tensorflow` can conflict with `torch-xla`. Prefer `tensorflow-cpu` when using PyTorch/XLA. To silence this warning, `pip uninstall -y tensorflow \u0026\u0026 pip install tensorflow-cpu`. If you are in a notebook environment such as Colab or Kaggle, restart your notebook runtime afterwards.\n"}
+,{"stream_name":"stderr","time":105.086542919,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":120.420503796,"data":"WARNING: Logging before InitGoogle() is written to STDERR\n"}
+,{"stream_name":"stderr","time":120.420751146,"data":"E0000 00:00:1791731688.842505      74 common_lib.cc:648] Could not set metric server port: INVALID_ARGUMENT: Could not find SliceBuilder port 8471 in any of the 0 ports provided in `tpu_process_addresses`=\"local\"\n"}
+,{"stream_name":"stderr","time":120.420758906,"data":"=== Source Location Trace: ===\n"}
+,{"stream_name":"stderr","time":120.420763146,"data":"learning/45eac/tfrc/runtime/common_lib.cc:238\n"}
+,{"stream_name":"stdout","time":120.640761031,"data":"torch 2.8.0+cpu | torch_xla 2.8.0 | devices 8\n"}
+,{"stream_name":"stderr","time":120.641172241,"data":"WARNING: Logging before InitGoogle() is written to STDERR\n"}
+,{"stream_name":"stderr","time":120.641185331,"data":"E0000 00:00:1791731688.842505      74 common_lib.cc:648] Could not set metric server port: INVALID_ARGUMENT: Could not find SliceBuilder port 8471 in any of the 0 ports provided in `tpu_process_addresses`=\"local\"\n"}
+,{"stream_name":"stderr","time":120.641191731,"data":"=== Source Location Trace: ===\n"}
+,{"stream_name":"stderr","time":120.641199431,"data":"learning/45eac/tfrc/runtime/common_lib.cc:238\n"}
+,{"stream_name":"stderr","time":120.641203821,"data":"\n"}
+,{"stream_name":"stderr","time":120.641209201,"data":"WARNING: Logging before InitGoogle() is written to STDERR\n"}
+,{"stream_name":"stderr","time":120.641213301,"data":"E0000 00:00:1791731688.842505      74 common_lib.cc:648] Could not set metric server port: INVALID_ARGUMENT: Could not find SliceBuilder port 8471 in any of the 0 ports provided in `tpu_process_addresses`=\"local\"\n"}
+,{"stream_name":"stderr","time":120.641218331,"data":"=== Source Location Trace: ===\n"}
+,{"stream_name":"stderr","time":120.641223081,"data":"learning/45eac/tfrc/runtime/common_lib.cc:238\n"}
+,{"stream_name":"stdout","time":135.096018357,"data":"train 4228 | val 200\n"}
+,{"stream_name":"stderr","time":135.459096529,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":135.459125339,"data":"\n"}
+,{"stream_name":"stderr","time":135.459131199,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":135.459700809,"data":"WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":135.459726689,"data":"\n"}
+,{"stream_name":"stderr","time":135.459731049,"data":"WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":139.291171379,"data":"token length: max 475 | p99 419 | median 303\n"}
+,{"stream_name":"stdout","time":139.291193919,"data":"MAX_LEN = 512\n"}
+,{"stream_name":"stdout","time":139.48943003,"data":"steps/epoch 528 | eval mỗi 132 bước | tổng 3168 bước\n"}
+,{"stream_name":"stderr","time":139.66160099,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":139.6616158,"data":"\n"}
+,{"stream_name":"stderr","time":139.66162121,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":284.966531747,"data":"trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273\n"}
+,{"stream_name":"stderr","time":285.018531023,"data":"[transformers] Passing `fsdp` as a string is deprecated and will be removed in Transformers v5.20. Use `fsdp=True` and configure everything via `fsdp_config` instead.\n"}
+,{"stream_name":"stderr","time":285.018546673,"data":"\n"}
+,{"stream_name":"stderr","time":285.018552403,"data":"[transformers] Passing `fsdp` as a string is deprecated and will be removed in Transformers v5.20. Use `fsdp=True` and configure everything via `fsdp_config` instead.\n"}
+,{"stream_name":"stderr","time":289.8836871,"data":"/usr/local/lib/python3.12/site-packages/jax/_src/cloud_tpu_init.py:88: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c \"echo always \u003e /sys/kernel/mm/transparent_hugepage/enabled\")\n"}
+,{"stream_name":"stderr","time":289.8837316,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":289.88373815,"data":"\n"}
+,{"stream_name":"stderr","time":289.8837476,"data":"/usr/local/lib/python3.12/site-packages/jax/_src/cloud_tpu_init.py:88: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c \"echo always \u003e /sys/kernel/mm/transparent_hugepage/enabled\")\n"}
+,{"stream_name":"stderr","time":289.88375317,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":325.342891077,"data":"/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.\n"}
+,{"stream_name":"stderr","time":325.342924388,"data":"  warnings.warn(warn_msg)\n"}
+,{"stream_name":"stderr","time":325.342931417,"data":"\n"}
+,{"stream_name":"stderr","time":325.342935288,"data":"/usr/local/lib/python3.12/site-packages/torch/utils/data/dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.\n"}
+,{"stream_name":"stderr","time":325.342939597,"data":"  warnings.warn(warn_msg)\n"}
+,{"stream_name":"stderr","time":325.949946682,"data":"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1847: UserWarning: For backward hooks to be called, module output should be a Tensor or a tuple of Tensors but received \u003cclass 'transformers.modeling_outputs.CausalLMOutputWithPast'\u003e\n"}
+,{"stream_name":"stderr","time":325.949983672,"data":"  warnings.warn(\"For backward hooks to be called,\"\n"}
+,{"stream_name":"stderr","time":325.949986922,"data":"\n"}
+,{"stream_name":"stderr","time":325.949989282,"data":"/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py:1847: UserWarning: For backward hooks to be called, module output should be a Tensor or a tuple of Tensors but received \u003cclass 'transformers.modeling_outputs.CausalLMOutputWithPast'\u003e\n"}
+,{"stream_name":"stderr","time":325.949992182,"data":"  warnings.warn(\"For backward hooks to be called,\"\n"}
+,{"stream_name":"stderr","time":1449.285352274,"data":"/tmp/ipykernel_74/349578155.py:40: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":1449.285381454,"data":"  xm.mark_step()\n"}
+,{"stream_name":"stderr","time":1449.285387214,"data":"\n"}
+,{"stream_name":"stderr","time":1449.285392044,"data":"/tmp/ipykernel_74/349578155.py:40: DeprecationWarning: Use torch_xla.sync instead\n"}
+,{"stream_name":"stderr","time":1449.285397004,"data":"  xm.mark_step()\n"}
+,{"stream_name":"stdout","time":1476.755730433,"data":"\n"}
+,{"stream_name":"stdout","time":1476.755765923,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-1\n"}
+,{"stream_name":"stdout","time":2313.877191146,"data":"\n"}
+,{"stream_name":"stdout","time":2313.877237056,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-2\n"}
+,{"stream_name":"stdout","time":3148.419714407,"data":"\n"}
+,{"stream_name":"stdout","time":3148.419745937,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-3\n"}
+,{"stream_name":"stdout","time":3984.410185316,"data":"\n"}
+,{"stream_name":"stdout","time":3984.410217466,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-4\n"}
+,{"stream_name":"stdout","time":4822.36503865,"data":"\n"}
+,{"stream_name":"stdout","time":4822.36507137,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-5\n"}
+,{"stream_name":"stdout","time":5657.129595046,"data":"\n"}
+,{"stream_name":"stdout","time":5657.129634336,"data":"[Saved] Đã lưu 392 LoRA tensors -\u003e /kaggle/working/qwen25-7b-lora-6ep/epoch-6\n"}
+,{"stream_name":"stdout","time":5657.144891105,"data":"--- KẾT QUẢ ĐÁNH GIÁ TỪNG EPOCH ---\n"}
+,{"stream_name":"stdout","time":5657.144904245,"data":"Epoch 1: val_loss 0.7206 | perplexity 2.056\n"}
+,{"stream_name":"stdout","time":5657.144909005,"data":"Epoch 2: val_loss 0.6819 | perplexity 1.978\n"}
+,{"stream_name":"stdout","time":5657.144912965,"data":"Epoch 3: val_loss 0.7053 | perplexity 2.024\n"}
+,{"stream_name":"stdout","time":5657.144916905,"data":"Epoch 4: val_loss 0.7781 | perplexity 2.177\n"}
+,{"stream_name":"stdout","time":5657.144920655,"data":"Epoch 5: val_loss 0.8989 | perplexity 2.457\n"}
+,{"stream_name":"stdout","time":5657.144924065,"data":"Epoch 6: val_loss 0.9413 | perplexity 2.563\n"}
+,{"stream_name":"stdout","time":5657.144927505,"data":"\n"}
+,{"stream_name":"stdout","time":5657.144930895,"data":"=\u003e Epoch tốt nhất (Val Loss thấp nhất): Epoch 2\n"}
+,{"stream_name":"stdout","time":5657.144934635,"data":"\n"}
+,{"stream_name":"stdout","time":5657.144938365,"data":"Danh sách tệp đã lưu trong thư mục đầu ra:\n"}
+,{"stream_name":"stdout","time":5657.144942515,"data":"['epoch-1', 'epoch-2', 'epoch-3', 'epoch-4', 'epoch-5', 'epoch-6', 'log_history.json', 'summary.json']\n"}
+,{"stream_name":"stdout","time":5818.729216642,"data":"/kaggle/working/qwen25-7b-lora-6ep.zip\n"}
+,{"stream_name":"stdout","time":5818.729242282,"data":"/kaggle/working/figures.zip\n"}
+,{"stream_name":"stderr","time":5831.76968267,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5831.864397409,"data":"[NbConvertApp] Writing 249367 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5834.211333052,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5834.920589118,"data":"[NbConvertApp] WARNING | Alternative text is missing on 2 image(s).\n"}
+,{"stream_name":"stderr","time":5834.960147688,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":5834.960159818,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5834.960603468,"data":"[NbConvertApp] Writing 459543 bytes to __results__.html\n"}
+]
